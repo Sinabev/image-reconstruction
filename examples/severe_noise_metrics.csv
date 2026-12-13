@@ -1,0 +1,7 @@
+metric,value
+condition_number,1775.351129666819
+clean_error,8.208918212145972e-14
+noisy_inverse_error,789.7864207427692
+best_lambda,1.0
+regularized_error,0.8119882315271063
+downsample_error,0.29560299622966135
